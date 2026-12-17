@@ -17,3 +17,4 @@ pip install -r requirements.txt
 3. Drift and transfer: `10`, `06`, `15b`
 4. Stable subset: `07`, `11b`, `13b`, `14`, `14a`–`14e`, `16b`
 5. Calibration, ablation and domain adaptation: `12`, `17`, `18`
+6. Exececute: `19`
